@@ -1,0 +1,76 @@
+body {
+        /* Dreamy ambient background */
+        background: url("https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=1920&q=80") center center fixed;
+        background-size: cover;
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 40px;
+      }
+       
+
+      /* Dark overlay so text is readable */
+      body::before {
+        content: ""; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(0, 0, 30, 0.25); z-index: -1;
+      }
+      /* All text white with shadow */
+      h1, h3, p, td, th, li, a { color: #ffffff; text-shadow: 0 2px 6px rgba(0,0,0,0.5); }
+
+      /* Glass card for header */
+      .header-card {
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 18px;
+        padding: 25px;
+        margin: 20px auto;
+        max-width: 900px;
+        backdrop-filter: blur(8px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        display: flex; align-items: center; gap: 25px;
+      }
+      .header-card img {
+        border-radius: 15px;
+        border: 3px solid rgba(255, 255, 255, 0.4);
+      }
+
+      /* Glass card for footer links */
+      .footer-links {
+        text-align: center;
+        margin-top: 50px;
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 12px;
+        backdrop-filter: blur(5px);
+        display: inline-block;
+        width: 80%;
+        max-width: 500px;
+      }
+      .footer-links a {
+        display: inline-block;
+        margin: 10px 20px;
+        padding: 12px 25px;
+        background: rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 30px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+
+      .footer-links a:hover {
+        background: rgba(255, 255, 255, 0.4);
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      }
+      /* Softer dotted line */
+      hr {
+        border: none;
+        border-top: 4px dotted rgba(255, 255, 255, 0.4);
+        width: 8%;
+        margin: 50px auto;
+      }
+      label {
+          color: #ffffff;
+          opacity: 1;
+          visibility: visible;
+          
+      }
